@@ -179,6 +179,10 @@ const KontaktPage = () => {
               </a>
             </strong>
           </p>
+          <p className="service-description">
+            Bitte beachten Sie, dass für ein Erstgespräch eine Gebühr anfallen
+            wird.
+          </p>
         </div>
 
         <div className="service-card">
