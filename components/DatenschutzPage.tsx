@@ -162,8 +162,8 @@ const Datenschutz = () => {
           <p>
             E-Mail:{" "}
             <strong>
-              <a href="mailto:info@koehlersupervision.de">
-                info@koehlersupervision.de
+              <a href="mailto:info@koehler-supervision.de">
+                info@koehler-supervision.de
               </a>
             </strong>
           </p>
