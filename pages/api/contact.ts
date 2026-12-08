@@ -36,7 +36,7 @@ export default async function handler(
     // E-Mail an die Supervisorin senden
     const { error } = await resend.emails.send({
       from: "Köhler Supervision <noreply@koehler-supervision.de>", // Hier deine Domain anpassen
-      to: "info@koehlersupervision.de", // E-Mail der Supervisorin
+      to: "info@koehler-supervision.de", // E-Mail der Supervisorin
       subject: `Neue Kontaktanfrage: ${subject}`,
       html: `
         <h2>Neue Kontaktanfrage über die Website</h2>
